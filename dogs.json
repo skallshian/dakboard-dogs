@@ -1,10 +1,10 @@
 [
   {
     "name": "Louie",
-    "status": "upcoming",
+    "status": "current",
     "photo_url": null,
     "departs": "2026-12-12",
-    "arrives": "2026-12-11",
+    "arrives": null,
     "breed": "Soft-Coated Wheaten Terrier",
     "age_years": 5.9,
     "weight_lbs": 38,
